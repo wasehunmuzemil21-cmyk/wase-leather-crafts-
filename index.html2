@@ -1,0 +1,831 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WASE LEATHER CRAFTS | Luxury Collection</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='15' fill='%23100e0c'/%3E%3Ctext x='50' y='72' font-size='70' text-anchor='middle' fill='%23d6b56d' font-family='serif'%3EW%3C/text%3E%3C/svg%3E">
+
+<style>
+:root {
+  --black: #100e0c;
+  --dark: #191410;
+  --brown: #382419;
+  --gold: #d6b56d;
+  --cream: #f3ead9;
+  --muted: #b9a991;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--black);
+  color: var(--cream);
+  font-family: 'Montserrat', sans-serif;
+}
+
+a { text-decoration: none; }
+
+header {
+  background: #090807;
+  padding: 20px 12px;
+  text-align: center;
+  border-bottom: 1px solid #71572e;
+}
+
+.logo-mark {
+  width: 76px;
+  height: 76px;
+  margin: auto;
+  border: 2px solid var(--gold);
+  outline: 1px solid #71572e;
+  outline-offset: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 65px;
+  font-weight: bold;
+}
+
+.brand-name {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold);
+  font-size: 36px;
+  letter-spacing: 7px;
+  margin: 15px 0 0;
+}
+
+.brand-sub {
+  color: #e7d5b5;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.tagline {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-top: 10px;
+}
+
+nav {
+  background: #17120e;
+  padding: 15px 5px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #584126;
+}
+
+nav a {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  margin: 5px 8px;
+}
+
+nav a:hover { color: white; }
+
+.cart-count {
+  background: var(--gold);
+  color: #100e0c;
+  border-radius: 50%;
+  padding: 3px 7px;
+  margin-left: 3px;
+}
+
+.hero {
+  min-height: 440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 15px;
+  background:
+    linear-gradient(#0009,#000b),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1400") center/cover;
+}
+
+.hero small {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.hero h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 48px;
+  color: white;
+  margin: 15px 0;
+  max-width: 700px;
+}
+
+.hero p {
+  color: #eee2cf;
+  max-width: 500px;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: #15100a;
+  border: 1px solid var(--gold);
+  padding: 13px 22px;
+  margin: 7px 3px;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.btn:hover {
+  background: transparent;
+  color: var(--gold);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+}
+
+section { padding: 55px 15px; }
+
+.section-title {
+  text-align: center;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.section-desc {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 30px;
+}
+
+.shop-tools {
+  max-width: 800px;
+  margin: 0 auto 25px;
+}
+
+#searchInput {
+  width: 100%;
+  padding: 14px;
+  background: #211a14;
+  color: white;
+  border: 1px solid #80643b;
+  font-size: 14px;
+  border-radius: 3px;
+  margin-bottom: 15px;
+}
+
+.filters {
+  text-align: center;
+}
+
+.filters button {
+  background: #241b14;
+  color: var(--gold);
+  border: 1px solid #80643b;
+  padding: 10px 13px;
+  margin: 4px;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.filters button.active,
+.filters button:hover {
+  background: var(--gold);
+  color: #100e0c;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+  gap: 20px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.product-card {
+  background: #201811;
+  border: 1px solid #493725;
+  text-align: center;
+  overflow: hidden;
+  transition: .3s;
+  border-radius: 3px;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.product-card img {
+  width: 100%;
+  height: 205px;
+  object-fit: cover;
+  background: #382419;
+  display: block;
+}
+
+.product-card h3 {
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  margin: 13px 5px 5px;
+}
+
+.product-card .category {
+  color: var(--muted);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.price {
+  color: var(--gold);
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.product-card .btn { margin-bottom: 17px; }
+
+.no-results {
+  text-align: center;
+  color: var(--gold);
+  padding: 30px;
+  display: none;
+}
+
+.cart-section { background: #19130f; }
+
+.cart-box {
+  max-width: 750px;
+  margin: auto;
+  background: #211a14;
+  padding: 20px;
+  border: 1px solid #80643b;
+  border-radius: 4px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #493725;
+  font-size: 13px;
+}
+
+.remove-btn {
+  background: #813c32;
+  color: white;
+  border: none;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.total {
+  text-align: right;
+  color: var(--gold);
+  font-size: 22px;
+  font-weight: bold;
+  margin: 22px 0;
+}
+
+.empty {
+  color: var(--muted);
+  text-align: center;
+  padding: 20px;
+}
+
+.checkout-box {
+  max-width: 650px;
+  margin: 35px auto 0;
+  background: #211a14;
+  border: 1px solid #80643b;
+  padding: 22px;
+  border-radius: 4px;
+}
+
+.checkout-box h3 {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+}
+
+label {
+  display: block;
+  color: var(--gold);
+  font-size: 12px;
+  margin-top: 13px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 13px;
+  background: #100e0c;
+  color: white;
+  border: 1px solid #72552e;
+  margin-top: 7px;
+  border-radius: 2px;
+  font-family: inherit;
+}
+
+.payment-section {
+  background: #100e0c;
+  text-align: center;
+}
+
+.telebirr {
+  max-width: 430px;
+  margin: auto;
+  padding: 25px;
+  background: #211a14;
+  border: 1px solid var(--gold);
+}
+
+.telebirr h3 {
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.telebirr p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+.copy-btn {
+  background: #493725;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+#about {
+  text-align: center;
+  background: #201811;
+  line-height: 1.9;
+}
+
+.about-text {
+  max-width: 750px;
+  margin: auto;
+  color: #d5c5ad;
+  font-size: 14px;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 15px;
+  max-width: 800px;
+  margin: 30px auto 0;
+}
+
+.feature {
+  border: 1px solid #6d512e;
+  padding: 20px 10px;
+  color: var(--gold);
+}
+
+.feature p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+#contact {
+  text-align: center;
+  line-height: 2;
+}
+
+#contact a { color: var(--gold); }
+
+footer {
+  background: #080706;
+  color: var(--muted);
+  text-align: center;
+  padding: 25px 10px;
+  border-top: 1px solid #72552e;
+  font-size: 11px;
+  line-height: 2;
+}
+
+footer strong { color: var(--gold); }
+
+@media(max-width:500px) {
+  .hero h2 { font-size: 34px; }
+  .products { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; }
+  .product-card img { height: 150px; }
+  .product-card h3 { font-size: 17px; }
+  nav a { margin: 4px; font-size: 11px; }
+  .brand-name { font-size: 29px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-mark">W</div>
+  <h1 class="brand-name">WASE</h1>
+  <div class="brand-sub">LEATHER CRAFTS</div>
+  <div class="tagline">CRAFTED WITH ELEGANCE</div>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#shop">SHOP</a>
+  <a href="#cart">CART <span class="cart-count" id="cartCount">0</span></a>
+  <a href="#about">ABOUT</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<div class="hero" id="home">
+  <small>THE ART OF LEATHER</small>
+  <h2>Elegance That Lasts Forever</h2>
+  <p>Discover timeless leather fashion and carefully selected accessories. Style, quality and elegance in every detail.</p>
+  <a href="#shop" class="btn">EXPLORE COLLECTION</a>
+</div>
+
+<section id="shop">
+  <h2 class="section-title">Our Collection</h2>
+  <p class="section-desc">Discover our exclusive leather products.</p>
+
+  <div class="shop-tools">
+    <input type="text" id="searchInput" placeholder="Search products..." oninput="searchProducts()">
+
+    <div class="filters">
+      <button class="active" onclick="filterProducts('All',this)">All</button>
+      <button onclick="filterProducts('Women',this)">Women</button>
+      <button onclick="filterProducts('Men',this)">Men</button>
+      <button onclick="filterProducts('Accessories',this)">Accessories</button>
+    </div>
+  </div>
+
+  <div class="products" id="productList"></div>
+  <div class="no-results" id="noResults">No products found. Try another search.</div>
+</section>
+
+<section id="cart" class="cart-section">
+  <h2 class="section-title">Shopping Cart</h2>
+  <p class="section-desc">Review your selected products.</p>
+
+  <div class="cart-box">
+    <div id="cartItems">
+      <div class="empty">Your shopping cart is empty.</div>
+    </div>
+    <div class="total" id="total">Total: ETB 0</div>
+  </div>
+
+  <div class="checkout-box" id="checkout">
+    <h3>Checkout</h3>
+    <p style="color:#b9a991;font-size:12px">Enter your information to place an order.</p>
+
+    <form id="orderForm">
+      <label>Full Name</label>
+      <input type="text" id="customerName" placeholder="Enter your full name" required>
+
+      <label>Phone Number</label>
+      <input type="tel" id="customerPhone" placeholder="Your phone number" required>
+
+      <label>Delivery Address</label>
+      <textarea id="customerAddress" rows="3" placeholder="Enter your delivery address" required></textarea>
+
+      <label>Payment Method</label>
+      <select id="paymentMethod" required>
+        <option value="">Select payment method</option>
+        <option value="Telebirr">Telebirr (Demo)</option>
+        <option value="Cash on Delivery">Cash on Delivery (Demo)</option>
+      </select>
+
+      <button type="submit" class="btn" style="width:100%;margin-top:20px">
+        PLACE ORDER VIA WHATSAPP
+      </button>
+    </form>
+  </div>
+</section>
+
+<section id="payment" class="payment-section">
+  <h2 class="section-title">Payment Information</h2>
+  <p class="section-desc">Telebirr demonstration payment details.</p>
+
+  <div class="telebirr">
+    <h3>Telebirr</h3>
+    <p>Payment Number</p>
+    <h2 style="color:#e3c27b">+251945211860</h2>
+    <p>Account Name: WASE LEATHER CRAFTS</p>
+    <button class="copy-btn" onclick="copyNumber()">COPY NUMBER</button>
+    <p style="margin-top:20px">This is a university project demonstration. Payments are not automatically processed or verified.</p>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">About WASE</h2>
+  <div class="about-text">
+    <p>WASE LEATHER CRAFTS is a fashion brand concept dedicated to timeless style, elegance and quality leather products.</p>
+    <p>Our collection brings together fashionable designs for men and women, along with carefully selected accessories.</p>
+    <p>Our philosophy is simple: <strong style="color:#d6b56d">Crafted with Elegance.</strong></p>
+  </div>
+
+  <div class="features">
+    <div class="feature">
+      <strong>QUALITY</strong>
+      <p>Quality-inspired designs</p>
+    </div>
+    <div class="feature">
+      <strong>STYLE</strong>
+      <p>Timeless fashion</p>
+    </div>
+    <div class="feature">
+      <strong>ELEGANCE</strong>
+      <p>Designed with care</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p>Have a question? Contact our team.</p>
+  <p>Phone: <a href="tel:+251945211860">+251945211860</a></p>
+  <p>Email: <a href="mailto:wasehunmuzemil21@gmail.com">wasehunmuzemil21@gmail.com</a></p>
+  <a class="btn" href="https://wa.me/251945211860" target="_blank">CONTACT ON WHATSAPP</a>
+</section>
+
+<footer>
+  <strong>WASE LEATHER CRAFTS</strong>
+  <p>CRAFTED WITH ELEGANCE</p>
+  <p>© 2026 WASE LEATHER CRAFTS. University Project Demo.</p>
+</footer>
+
+<script>
+const products = [
+  {
+    name:"Women's Leather Handbag",
+    category:"Women",
+    price:3500,
+    image:"https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+  },
+  {
+    name:"Women's Leather Shoes",
+    category:"Women",
+    price:4200,
+    image:"https://images.unsplash.com/photo-1543163521-1bf539c55dd?w=600"
+  },
+  {
+    name:"Women's Leather Jacket",
+    category:"Women",
+    price:6500,
+    image:"https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600"
+  },
+  {
+    name:"Fashion Shoulder Bag",
+    category:"Women",
+    price:2800,
+    image:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600"
+  },
+  {
+    name:"Men's Leather Shoes",
+    category:"Men",
+    price:4800,
+    image:"https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600"
+  },
+  {
+    name:"Men's Leather Jacket",
+    category:"Men",
+    price:7000,
+    image:"https://images.unsplash.com/photo-1520975958225-5c7c8f7a5f5d?w=600"
+  },
+  {
+    name:"Men's Leather Bag",
+    category:"Men",
+    price:3900,
+    image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+  },
+  {
+    name:"Men's Leather Belt",
+    category:"Men",
+    price:1200,
+    image:"https://images.unsplash.com/photo-1624222247344-550fb8c7b7f8?w=600"
+  },
+  {
+    name:"Leather Wallet",
+    category:"Accessories",
+    price:1500,
+    image:"https://images.unsplash.com/photo-1627123424574-724758594e93?w=600"
+  },
+  {
+    name:"Leather Watch Strap",
+    category:"Accessories",
+    price:900,
+    image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+  },
+  {
+    name:"Leather Backpack",
+    category:"Accessories",
+    price:3200,
+    image:"https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600"
+  },
+  {
+    name:"Leather Accessories",
+    category:"Accessories",
+    price:1100,
+    image:"https://images.unsplash.com/photo-1622560480654-d96214fdc887?w=600"
+  }
+];
+
+let cart = [];
+let currentCategory = "All";
+
+function displayProducts(list) {
+  const container = document.getElementById("productList");
+  const noResults = document.getElementById("noResults");
+
+  container.innerHTML = "";
+
+  if (list.length === 0) {
+    noResults.style.display = "block";
+    return;
+  }
+
+  noResults.style.display = "none";
+
+  list.forEach(product => {
+    const originalIndex = products.indexOf(product);
+
+    container.innerHTML += `
+      <div class="product-card">
+        <img src="${product.image}"
+             alt="${product.name}"
+             loading="lazy"
+             onerror="this.onerror=null;this.src='https://placehold.co/500x400/382419/d6b56d?text=WASE+LEATHER';">
+        <h3>${product.name}</h3>
+        <p class="category">${product.category}</p>
+        <p class="price">ETB ${product.price.toLocaleString()}</p>
+        <button class="btn" onclick="addToCart(${originalIndex})">ADD TO CART</button>
+      </div>
+    `;
+  });
+}
+
+function filterProducts(category, button) {
+  currentCategory = category;
+
+  document.querySelectorAll(".filters button").forEach(btn => {
+    btn.classList.remove("active");
+  });
+
+  button.classList.add("active");
+  searchProducts();
+}
+
+function searchProducts() {
+  const search = document.getElementById("searchInput").value.toLowerCase();
+
+  const filtered = products.filter(product => {
+    const matchesCategory =
+      currentCategory === "All" ||
+      product.category === currentCategory;
+
+    const matchesSearch =
+      product.name.toLowerCase().includes(search) ||
+      product.category.toLowerCase().includes(search);
+
+    return matchesCategory && matchesSearch;
+  });
+
+  displayProducts(filtered);
+}
+
+function addToCart(index) {
+  cart.push(products[index]);
+  updateCart();
+  alert(products[index].name + " added to your cart!");
+}
+
+function removeItem(index) {
+  cart.splice(index, 1);
+  updateCart();
+}
+
+function updateCart() {
+  const container = document.getElementById("cartItems");
+  const totalElement = document.getElementById("total");
+  const countElement = document.getElementById("cartCount");
+
+  container.innerHTML = "";
+  let total = 0;
+
+  if (cart.length === 0) {
+    container.innerHTML =
+      '<div class="empty">Your shopping cart is empty.</div>';
+  }
+
+  cart.forEach((item, index) => {
+    total += item.price;
+
+    container.innerHTML += `
+      <div class="cart-item">
+        <span>${item.name}<br>ETB ${item.price.toLocaleString()}</span>
+        <button class="remove-btn" onclick="removeItem(${index})">REMOVE</button>
+      </div>
+    `;
+  });
+
+  totalElement.textContent = "Total: ETB " + total.toLocaleString();
+  countElement.textContent = cart.length;
+}
+
+function copyNumber() {
+  const number = "+251945211860";
+
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(number)
+      .then(() => alert("Telebirr number copied!"))
+      .catch(() => alert("Telebirr number: " + number));
+  } else {
+    alert("Telebirr number: " + number);
+  }
+}
+
+document.getElementById("orderForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  if (cart.length === 0) {
+    alert("Your cart is empty. Please add products first.");
+    return;
+  }
+
+  const name = document.getElementById("customerName").value.trim();
+  const phone = document.getElementById("customerPhone").value.trim();
+  const address = document.getElementById("customerAddress").value.trim();
+  const payment = document.getElementById("paymentMethod").value;
+
+  if (!name || !phone || !address || !payment) {
+    alert("Please complete all checkout information.");
+    return;
+  }
+
+  let total = 0;
+  let message = "WASE LEATHER CRAFTS - NEW ORDER\n\n";
+
+  message += "Customer: " + name + "\n";
+  message += "Phone: " + phone + "\n";
+  message += "Address: " + address + "\n\n";
+  message += "ORDER DETAILS:\n";
+
+  cart.forEach(item => {
+    message += "- " + item.name + " - ETB " +
+      item.price.toLocaleString() + "\n";
+    total += item.price;
+  });
+
+  message += "\nTOTAL: ETB " + total.toLocaleString();
+  message += "\nPayment Method: " + payment;
+
+  if (payment === "Telebirr") {
+    message += "\nTelebirr Number: +251945211860";
+    message += "\nPlease confirm payment separately.";
+  }
+
+  message += "\n\nThis is a university project demo order.";
+
+  const whatsappURL =
+    "https://wa.me/251945211860?text=" +
+    encodeURIComponent(message);
+
+  alert("Your order message is ready. Send it through WhatsApp to complete the demo order.");
+
+  window.open(whatsappURL, "_blank");
+});
+
+displayProducts(products);
+updateCart();
+</script>
+
+</body>
+</html>
